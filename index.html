@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sanchita Sanjay Shirole, aspiring UI/UX Designer and Frontend Developer.">
+  <title>Sanchita Sanjay Shirole — UI/UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261203-27">
+</head>
+<body data-theme="dark">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <span aria-hidden="true">↑</span>
+  </button>
+
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">S</span>
+        <span>Sanchita.</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="assets/sanchita-shirole-resume.pdf" download>Resume <span>↓</span></a>
+        <button class="theme-toggle" type="button" aria-pressed="true" aria-label="Switch to light theme">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+          <span class="theme-label">Light theme</span>
+        </button>
+        <a href="#contact" class="nav-cta">Let’s talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Open to UI/UX opportunities</div>
+        <h1>
+          <span class="hero-line"><span>Designing clear,</span></span>
+          <span class="hero-line"><span><em>human</em> experiences.</span></span>
+        </h1>
+        <p class="hero-intro">Hi, I’m <strong>Sanchita Sanjay Shirole</strong> — an aspiring UI/UX Designer & Frontend Developer, turning complex ideas into intuitive digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="button button-text" href="mailto:shirolesanchita@gmail.com">shirolesanchita@gmail.com <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><span>Based in</span><strong>Maharashtra, India</strong></div>
+          <div><span>Focus</span><strong>UI/UX & Frontend</strong></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-card">
+          <div class="portrait-grid" aria-hidden="true"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <img class="portrait-photo" src="assets/sanchita-shirole.jpg" alt="Sanchita Shirole">
+          <div class="floating-tag tag-figma">
+            <span class="tag-icon figma-icon"><i></i><i></i><i></i><i></i><i></i></span>
+            Figma
+          </div>
+          <div class="floating-tag tag-code">
+            <span class="code-icon">&lt;/&gt;</span>
+            Frontend
+          </div>
+        </div>
+        <div class="hero-index" aria-hidden="true">
+          <span>UI/UX</span>
+          <span>01 — 26</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of expertise">
+      <div class="ticker-track">
+        <span>UI Design</span><b>✦</b>
+        <span>Frontend Development</span><b>✦</b>
+        <span>Responsive Interfaces</span><b>✦</b>
+        <span>Visual Layout</span><b>✦</b>
+        <span>User Experience</span><b>✦</b>
+        <span>UI Design</span><b>✦</b>
+        <span>Frontend Development</span><b>✦</b>
+        <span>Responsive Interfaces</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="work section container" id="work">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-kicker">Selected work</p>
+          <h2>Projects with purpose.</h2>
+        </div>
+        <p>Interfaces, visual communication,<br>and products built with care.</p>
+      </div>
+
+      <div class="project-controls reveal">
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="product" aria-pressed="false">Product UX <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="visual" aria-pressed="false">Visual design <span>04</span></button>
+        </div>
+        <p class="filter-status" aria-live="polite">Showing all 6 projects</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-large reveal" id="project-detector" data-category="product">
+          <div class="project-preview detector-preview">
+            <img class="detector-screenshot" src="assets/fake-social-media-analyzer.png" alt="Fake Social Media Analyzer interface with profile and chat analysis options" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">01 / AI & UX</p>
+              <h3>Fake Social Media Profile Detector</h3>
+            </div>
+            <a class="project-arrow" href="#project-detector" aria-label="View project details">↗</a>
+            <p class="project-description">Designed profile-analysis and results screens in Figma, then built the interface in HTML and CSS. Contributed to a Random Forest and SVM workflow with data preprocessing and feature extraction.</p>
+          </div>
+          <div class="project-tags"><span>Figma</span><span>Canva</span><span>HTML & CSS</span><span>Python</span><span>Random Forest</span><span>SVM</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div>
+        </article>
+
+        <article class="project-card reveal" id="project-cab" data-category="product">
+          <div class="project-preview cab-preview">
+            <img class="cab-screenshot" src="assets/cabmate-homepage.png" alt="CabMate home page with ride booking and sign-up options" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">02 / Product Design</p>
+              <h3>CAB MATE</h3>
+            </div>
+            <a class="project-arrow" href="#project-cab" aria-label="View project details">↗</a>
+            <p class="project-description">Designed responsive rider, driver, and admin experiences, then implemented them with a web stack. Includes secure login, ride history, multiple ride options, and real-time tracking to reduce manual booking effort; tested as part of the team.</p>
+          </div>
+          <div class="project-tags"><span>Figma</span><span>Canva</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>PHP</span><span>MySQL</span></div>
+        </article>
+
+        <article class="project-card reveal" id="project-job-fair" data-category="visual">
+          <div class="project-preview jobfair-preview">
+            <img class="jobfair-screenshot" src="assets/job-fair-brochure.png" alt="Bharati Vidyapeeth's BVIMIT Job Fair 2026 brochure with event details and career domains" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">03 / Visual Design</p>
+              <h3>College Job Fair Brochure</h3>
+            </div>
+            <a class="project-arrow" href="#project-job-fair" aria-label="View Job Fair brochure project">↗</a>
+            <p class="project-description">Created a Figma brochure that organizes event details into a clear, attractive, easy-to-read layout for visitors. Received an appreciation certificate for the work.</p>
+          </div>
+          <div class="project-tags"><span>Figma</span><span>Visual Layout</span><span>Brochure Design</span></div>
+        </article>
+
+        <article class="project-card reveal" id="project-milan" data-category="visual">
+          <div class="project-preview milan-preview">
+            <img class="milan-screenshot" src="assets/milan-event-brochure.png" alt="Milan event brochure for Boots, Beats & Beginnings Freshers 2026" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">04 / Visual Design</p>
+              <h3>Milan Event Brochure</h3>
+            </div>
+            <a class="project-arrow" href="#project-milan" aria-label="View Milan brochure project">↗</a>
+            <p class="project-description">Designed a brochure for the college Milan event, arranging event information into an engaging, easy-to-read layout for attendees.</p>
+          </div>
+          <div class="project-tags"><span>Figma</span><span>Visual Layout</span><span>Event Design</span></div>
+        </article>
+
+        <article class="project-card reveal" id="project-manthan" data-category="visual">
+          <div class="project-preview manthan-preview">
+            <img class="manthan-screenshot" src="assets/manthan-brochure.png" alt="Manthan brochure for 24 and 25 March featuring sports, technology, and culture" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">05 / Visual Design</p>
+              <h3>Manthan Brochure</h3>
+            </div>
+            <a class="project-arrow" href="#project-manthan" aria-label="View Manthan brochure project">↗</a>
+            <p class="project-description">Manthan event brochure featuring sports, technology, and culture, with the event dates and theme presented prominently.</p>
+          </div>
+          <div class="project-tags"><span>Visual Design</span><span>Brochure Design</span><span>Event Design</span></div>
+        </article>
+
+        <article class="project-card reveal" id="project-summer-camp" data-category="visual">
+          <div class="project-preview summer-camp-preview">
+            <img class="summer-camp-screenshot" src="assets/summer-camp-brochure.png" alt="Summer Camp 2023 brochure with activities, registration information, camp dates, and venue" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <div>
+              <p class="project-number">06 / Visual Design</p>
+              <h3>Summer Camp Brochure</h3>
+            </div>
+            <a class="project-arrow" href="#project-summer-camp" aria-label="View Summer Camp brochure project">↗</a>
+            <p class="project-description">Summer Camp 2023 brochure highlighting activities, registration details, dates, and venue.</p>
+          </div>
+          <div class="project-tags"><span>Visual Design</span><span>Brochure Design</span><span>Event Design</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-heading reveal">
+          <p class="section-kicker">About me</p>
+          <h2>Curious by nature.<br><em>Designer by choice.</em></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I’m an aspiring UI/UX Designer and Frontend Developer pursuing an <strong>MCA at Bharati Vidyapeeth’s Institute of Management and Information Technology</strong>.</p>
+          <p>From interface design in Figma and Canva to responsive builds with HTML, CSS, JavaScript, and Bootstrap, I enjoy making information clear and digital experiences easier to use.</p>
+          <div class="stats">
+            <div><strong>10+</strong><span>Years of<br>Bharatanatyam</span></div>
+            <div><strong>3</strong><span>Years of<br>NSS service</span></div>
+            <div><strong>8.10</strong><span>BCA CGPA</span></div>
+          </div>
+          <a class="resume-link" href="assets/sanchita-shirole-resume.pdf" download>Download my résumé <span>↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section container" id="experience">
+      <div class="section-heading reveal">
+        <div>
+          <p class="section-kicker">The toolkit</p>
+          <h2>What I work with.</h2>
+        </div>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-category">
+          <span class="skill-index">01</span>
+          <h3>Design</h3>
+          <div class="skill-list"><span>Figma</span><span>Canva</span><span>UI Design</span><span>Responsive Design</span><span>Visual Layout</span></div>
+        </div>
+        <div class="skill-category">
+          <span class="skill-index">02</span>
+          <h3>Development</h3>
+          <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+        </div>
+        <div class="skill-category">
+          <span class="skill-index">03</span>
+          <h3>Programming</h3>
+          <div class="skill-list"><span>Python</span><span>PHP</span><span>SQL</span><span>MySQL</span></div>
+        </div>
+        <div class="skill-category">
+          <span class="skill-index">04</span>
+          <h3>Tools & more</h3>
+          <div class="skill-list"><span>Git</span><span>VS Code</span><span>ChatGPT</span><span>Claude</span><span>Antigravity</span><span>Cursor</span><span>Digital Marketing</span></div>
+        </div>
+      </div>
+
+      <div class="education reveal">
+        <p class="section-kicker">Education</p>
+        <div class="timeline">
+          <article>
+            <span>2025 — 2027</span>
+            <div><h3>Master of Computer Applications</h3><p>Bharati Vidyapeeth’s Institute of Management and Information Technology</p></div>
+            <b>Currently pursuing</b>
+          </article>
+          <article>
+            <span>2022 — 2025</span>
+            <div><h3>Bachelor of Computer Application (BCA)</h3><p>Bharati Vidyapeeth Deemed to be University (DU) College, Kharghar</p></div>
+            <b>CGPA 8.10</b>
+          </article>
+          <article>
+            <span>2020 — 2022</span>
+            <div><h3>Higher Secondary Certificate (HSC)</h3><p>Convent of Jesus and Mary Jr. College, Kharghar · Maharashtra State Board</p></div>
+          </article>
+          <article>
+            <span>2019 — 2020</span>
+            <div><h3>Secondary School Certificate (SSC)</h3><p>Bharati Vidyapeeth English Medium School, C.B.D. Belapur · CBSE</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="recognition reveal">
+        <div class="recognition-heading">
+          <p class="section-kicker">Beyond the screen</p>
+          <h2>Always learning.<br><em>Always contributing.</em></h2>
+        </div>
+        <div class="recognition-grid">
+          <article class="recognition-card">
+            <span class="recognition-icon">✳</span>
+            <h3>Certifications & learning</h3>
+            <ul>
+              <li>Certificate for designing the Summer Camp brochure</li>
+              <li>Python Workshop: NumPy & Pandas, conducted by the UG college</li>
+              <li>Core Java Bootcamp: Zero to Hero, Toppers Bootcamp</li>
+            </ul>
+          </article>
+          <article class="recognition-card">
+            <span class="recognition-icon">✳</span>
+            <h3>Achievements & activities</h3>
+            <ul>
+              <li>Appreciation for the Job Fair and Milan brochures</li>
+              <li>Cultural & Decoration Team member: event aesthetics, stage design, coordination, and event banners</li>
+              <li>Volunteered at a college Job Fair, managing registrations and event coordination</li>
+              <li>First Class in three levels of state-level singing and dance examinations</li>
+              <li>10+ years of Bharatanatyam training, performing at cultural events</li>
+              <li>NSS volunteer for 3 years, supporting awareness campaigns, cleanliness drives, and educational outreach</li>
+              <li>Active in hackathons and technical projects</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="section-kicker">Have a project in mind?</p>
+        <h2>Let’s create something<br><em>meaningful.</em></h2>
+        <a class="contact-link" href="mailto:shirolesanchita@gmail.com">shirolesanchita@gmail.com <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner reveal">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>Sanchita.</span></a>
+      <p>Designed & built with intention.</p>
+      <div class="social-links">
+        <a href="mailto:shirolesanchita@gmail.com">Email</a>
+        <a href="tel:+917715074667">Phone</a>
+        <a href="https://www.linkedin.com/in/sanchita-shirole-501723316/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Sanchitaa25" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261203"></script>
+</body>
+</html>
